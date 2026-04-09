@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhrubo Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0f172a;color:#fff;transition:0.3s}
+.light{background:#f1f5f9;color:#0f172a}
+
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:#020617}
+header h1{color:#38bdf8}
+nav a{margin:0 10px;color:white;text-decoration:none}
+nav a:hover{color:#38bdf8}
+
+.toggle{cursor:pointer;padding:8px 15px;background:#38bdf8;border:none;border-radius:5px}
+
+.hero{height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.hero h2{font-size:40px}
+.hero span{color:#38bdf8}
+
+.btn{margin-top:20px;padding:10px 20px;background:#38bdf8;border:none;border-radius:5px;cursor:pointer}
+
+section{padding:60px 20px;text-align:center}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#1e293b;padding:20px;border-radius:15px;transition:0.3s}
+.card:hover{transform:translateY(-10px) scale(1.03)}
+.card img{width:100%;border-radius:10px}
+.skills{display:flex;flex-wrap:wrap;justify-content:center;gap:15px}
+.skill{background:#38bdf8;padding:10px 15px;border-radius:20px;color:#000}
+.contact-info{display:flex;justify-content:center;flex-direction:column;align-items:center;gap:15px;margin-top:20px}
+.contact-item{display:flex;align-items:center;gap:10px}
+.contact-item img{width:25px}
+footer{background:#020617;padding:20px;text-align:center}
+@media(max-width:600px){.hero h2{font-size:28px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Dhrubo</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#about">About Me</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+</nav>
+<button class="toggle" onclick="toggleMode()">Mode</button>
+</header>
+<div class="hero">
+<h2>Hi, I'm <span>Dhrubo</span></h2>
+<p>Graphic Designer | Video Editor | Creator</p>
+<button class="btn">Download CV</button>
+</div>
+<section id="about">
+<h2>About Me</h2>
+<p>I am a creative student passionate about graphic design, video editing, and digital content creation. I specialize in cinematic video edits, high-impact thumbnails, and engaging social media content. I constantly seek to improve my skills and create projects that stand out.</p>
+</section>
+<section id="projects">
+<h2>Projects</h2>
+<div class="projects">
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<h3>Thumbnail Design</h3>
+<p>High CTR thumbnails</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<h3>Cinematic Video</h3>
+<p>Storytelling edits</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<h3>Reels Content</h3>
+<p>Short engaging videos</p>
+</div>
+</div>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" width="45"></div>
+<div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-original.svg" width="45"></div>
+<div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg" width="45"></div>
+<div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/davinciresolve/davinciresolve-original.svg" width="45"></div>
+<div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45"></div>
+<div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45"></div>
+</div>
+</section>
+<section id="contact">
+<h2>Contact Me</h2>
+<div class="contact-info">
+<div class="contact-item"><img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" alt="email icon"><span>your.email@example.com</span></div>
+<div class="contact-item"><img src="https://cdn-icons-png.flaticon.com/512/15/15903.png" alt="phone icon"><span>+880 123 456 789</span></div>
+</div>
+</section>
+<footer>
+<p>© 2026 Dhrubo</p>
+</footer>
+<script>
+function toggleMode(){document.body.classList.toggle('light')}
+</script>
+</body>
+</html>
